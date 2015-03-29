@@ -1,4 +1,3 @@
-# Example Usage
 ## Circuit
 ![rf433_bb](https://cloud.githubusercontent.com/assets/649340/6886140/6d7c4c74-d634-11e4-8ea9-0b8d431d196e.png)
 
