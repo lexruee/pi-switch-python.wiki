@@ -44,9 +44,12 @@ The second one is used to set the channel code.
 
 
 ## Code
+The code below turns on a remote power socket with address group 1 and channel code 1.
+It waits 3 seconds and turns off the remote power socket.
 
 ```python
 import pi_switch
+import time
 
 address_group = 1 # Address group (1..4)
 channel = 1 # Channel (1..4)
@@ -55,5 +58,6 @@ switch = pi_switch.RCSwitchB(address_group, channel)
 switch.enableTransmit(0) # use WiringPi pin 0 <=> GPIO17
 
 switch.switchOn()
+time.sleep(3)
 switch.switchOff()
 ```
