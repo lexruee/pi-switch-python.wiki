@@ -13,12 +13,16 @@ red wire <=> 5 Volt Vcc
 ### Remote power socket
 ![image](https://cloud.githubusercontent.com/assets/649340/6886160/1bbd0710-d635-11e4-8a00-e1c26cd3fe36.png)
 
+* [Conrad webshop](http://www.conrad.ch/ce/de/product/1219999/Funk-Schalter-Set-Zwischenstecker-4teilig-Reichweite-max-im-Freifeld-30-m-Einsatzort-Innenbereich?ref=searchDetail)
 
 ### RF433MHZ Transmitter / Receiver
 ![](http://cdn.instructables.com/FDM/Y7JT/HM8DG3PH/FDMY7JTHM8DG3PH.LARGE.jpg)
 
 * modulation: ASK
 * frequency: 433MHz
+<p>
+</p>
+* [Boxtec webshop](http://shop.boxtec.ch/433mhz-link-kit-p-40971.html)
 
 
 ## Code
