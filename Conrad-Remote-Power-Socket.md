@@ -24,8 +24,6 @@ red wire <=> 5 Volt Vcc <--> 5 Volt Vcc
 ## Hardware
 
 ### Remote power socket
-![image](https://cloud.githubusercontent.com/assets/649340/6886160/1bbd0710-d635-11e4-8a00-e1c26cd3fe36.png)
-
 Set both rotary switches to one.
 The first rotary switch is responsible for the address group. 
 The second one is used to set the channel code.
@@ -34,7 +32,6 @@ The second one is used to set the channel code.
 * [Conrad webshop](http://www.conrad.ch/ce/de/product/1219999/Funk-Schalter-Set-Zwischenstecker-4teilig-Reichweite-max-im-Freifeld-30-m-Einsatzort-Innenbereich?ref=searchDetail)
 
 ### RF433MHZ Transmitter / Receiver
-![](http://cdn.instructables.com/FDM/Y7JT/HM8DG3PH/FDMY7JTHM8DG3PH.LARGE.jpg)
 
 * modulation: ASK
 * frequency: 433MHz
