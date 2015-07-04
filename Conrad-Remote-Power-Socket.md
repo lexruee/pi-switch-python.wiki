@@ -14,7 +14,7 @@ The shopping list below is for users in Switzerland (sry for that):
 ## Circuit
 ![rf433_bb](https://cloud.githubusercontent.com/assets/649340/6886140/6d7c4c74-d634-11e4-8ea9-0b8d431d196e.png)
 
-The figire above is self-explanatory. We use GPIO17 for sending the data signal.
+The figure above is self-explanatory. We use GPIO17 for sending the data signal.
 ```
 yellow wire <=> data <--> GPIO17
 black wire <=> ground <--> ground
